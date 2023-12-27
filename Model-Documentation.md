@@ -14,3 +14,5 @@ Explain the expected format for input data when using the AI models for each mod
 Describe how users should interpret and understand the model's output.
 Include information on confidence scores or probability values if relevant.
 
+![unnamed](https://github.com/DanishNadar/SPIRON/assets/89051895/aea92685-ca2e-4880-b344-464bfe50cc99)
+<img src="https://github.com/DanishNadar/SPIRON/assets/89051895/aea92685-ca2e-4880-b344-464bfe50cc99 width="300" height="300">
