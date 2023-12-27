@@ -1,4 +1,4 @@
-# Machine Learning Model Documentation
+# Model Documentation
 
 ## Introduction
 Describe the purpose and capabilities of the AI models, and intended audience. 
