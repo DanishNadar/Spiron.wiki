@@ -1,1 +1,1 @@
-## Information is Wealth
+SpironStack: Python, HTML5, MySQL, CSS 3, Django, Koglin, Flutter, TensorFlow, PyTorch, Github, Visual Studio Code, and Android Studio
